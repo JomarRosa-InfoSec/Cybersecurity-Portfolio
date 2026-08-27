@@ -2,65 +2,34 @@
 
 # Hi, I'm Jomar Rosa 👋
 
-### Aspiring Cybersecurity Analyst
+### Aspiring Cybersecurity Professional
 
-I'm an aspiring cybersecurity professional currently developing foundational knowledge and practical skills through the Google Cybersecurity Professional Certificate.
+I am an aspiring cybersecurity professional with a strong interest in protecting organizations, people, and information from security threats. I am committed to developing my technical knowledge, problem-solving abilities, and communication skills as I progress through the Google Cybersecurity Professional Certificate.
 
-My areas of study include cybersecurity principles, security frameworks and controls, network security, Linux, SQL, Python, security information and event management (SIEM), intrusion detection systems (IDS), incident detection, investigation, and response.
+My values include protecting people and organizations and contributing to a secure and responsible digital environment. I am particularly interested in cybersecurity because it combines analytical thinking, continuous learning, and problem-solving to help identify and reduce security risks.
 
-## 🛡️ Cybersecurity Focus
+As I continue developing my skills, I aim to apply my strengths, values, and growing cybersecurity knowledge to support the security goals of an organization. My goal is to begin a career in cybersecurity and continue growing as a security professional through hands-on learning and practical experience.
 
-* Cybersecurity Fundamentals
-* Security Frameworks and Controls
-* Network Security
-* Incident Detection and Response
-* Security Monitoring
-* SIEM
-* IDS
-* Log Analysis
-* Threats, Risks, and Vulnerabilities
+## 🛡️ My Strengths
 
-## 🔧 Technologies & Tools
+* Problem-solving and analytical thinking
+* Commitment to continuous learning
+* Developing technical and cybersecurity skills
 
-* Linux
-* SQL
-* Python
-* Wireshark
-* tcpdump
-* Splunk
-* Chronicle
-* GitHub
+## 🎯 My Values
 
-## 📚 Currently Learning
+* Protecting people and organizations
+* Supporting a secure and responsible digital environment
 
-* Cybersecurity foundations
-* Network security
-* Linux command line
-* SQL for security analysis
-* Python automation
-* Security incident detection and response
-* SIEM and IDS tools
-* Security logs and investigations
+## 📚 Current Learning Journey
 
-## 🧪 Cybersecurity Projects
-
-As I progress through the Google Cybersecurity Professional Certificate, I will document hands-on activities and projects demonstrating my cybersecurity skills.
-
-Planned areas include:
-
-* 🔎 Security Log Analysis
-* 🌐 Network Traffic Analysis
-* 🚨 Incident Detection and Response
-* 🛡️ SIEM Security Monitoring
-* 🐧 Linux Security Tasks
-* 🗃️ SQL Security Queries
-* 🐍 Python Automation
+I am currently developing my cybersecurity knowledge through the Google Cybersecurity Professional Certificate. Throughout the program, I will continue building my understanding of cybersecurity concepts and documenting my progress and professional development.
 
 ## 🎯 Career Goal
 
-My goal is to begin a career in cybersecurity and continue developing my technical and analytical skills in areas such as security operations, threat detection, incident response, and security analysis.
+My goal is to begin a career in cybersecurity where I can continue developing my skills, contribute to protecting organizational assets and information, and grow as a cybersecurity professional.
 
 ## 📫 Connect With Me
 
-* LinkedIn: (https://www.linkedin.com/in/jomar-javier-rosa-roque-016a182ba/)
-* TryHackMe: (https://tryhackme.com/p/jomogta18)
+* LinkedIn: [Jomar Javier Rosa Roque](https://www.linkedin.com/in/jomar-javier-rosa-roque-016a182ba/)
+* TryHackMe: [jomogta18](https://tryhackme.com/p/jomogta18)
